@@ -1,12 +1,12 @@
-Edris Bank - Python Banking System
-A comprehensive and visually appealing banking system built with Python Tkinter that allows users to register accounts, perform banking operations, and generate financial statements with Excel-based data storage.
+<h1>Edris Bank - Python Banking System</h1>
+<p>A comprehensive and visually appealing banking system built with Python Tkinter that allows users to register accounts, perform banking operations, and generate financial statements with Excel-based data storage.</p>
 
 https://img.shields.io/badge/Python-3.8%252B-blue
 https://img.shields.io/badge/GUI-Tkinter-green
 https://img.shields.io/badge/Data-Pandas-orange
 https://img.shields.io/badge/Storage-Excel-brightgreen
 
-📋 Table of Contents
+<h1>📋 Table of Contents</h1>
 Features
 
 Screenshots

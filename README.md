@@ -35,36 +35,15 @@
 <li>Balance Inquiry: Real-time account balance display</li>
 </ul>
 <h2>📊 Financial Management</h2>
-Transaction Logging: Automatic recording of all financial activities
-
-Mini-Statement: Recent transactions display on dashboard
-
-Full Statement: Comprehensive transaction history viewer
-
-Export Capability: Download statements as text files
-
-💾 Data Storage
-Excel-Based Storage: Secure data persistence using pandas
-
-Account Management: Customer information and balance storage
-
-Transaction History: Complete audit trail of all operations
-
-🖼️ Screenshots
-(Add your screenshots here after uploading)
-
-Login/Registration Interface
-
-User Dashboard
-
-Transaction History
-
-Statement Export
-
-🚀 Installation
-Prerequisites
-Step-by-Step Setup
-Clone the repository
-Python 3.8 or higher
-
-pip (Python package manager)
+<ul>
+<li>Transaction Logging: Automatic recording of all financial activities</li>
+<li>Mini-Statement: Recent transactions display on dashboard</li>
+<li>Full Statement: Comprehensive transaction history viewer</li>
+<li>Export Capability: Download statements as text files</li>
+</ul>
+<h2>💾 Data Storage</h2>
+<ul>
+<li>Excel-Based Storage: Secure data persistence using pandas</li>
+<li>Account Management: Customer information and balance storage</li>
+<li>Transaction History: Complete audit trail of all operations</li>
+</ul>
